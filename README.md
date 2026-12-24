@@ -1,16 +1,41 @@
 ![Hey, I'm Nate Powell — full-stack products, 3D prototypes, simulation, applied AI, evaluation](assets/banner.png)
 
-I'm a student at the University of Waterloo who builds social products, simulations and AI systems. I like projects that can be tested, and I write down what didn't work as well as what did. Starting Winter 2027, I'll be a Computer Engineering Intern in AI Agent Engineering at Infosys (InStep), in Bengaluru.
+I'm a University of Waterloo student and an incoming software engineering intern with Infosys InStep (Winter 2027, Bengaluru). I work on agentic AI, simulation and full-stack products, with an interest in infrastructure and defensive security.
 
 **[Portfolio](https://personal-website-ten-lyart.vercel.app/)** · [Résumé](https://personal-website-ten-lyart.vercel.app/resumes.html) · [Contact](https://personal-website-ten-lyart.vercel.app/#contact)
 
-## Selected projects
+## Featured projects
 
-| Project | What it is | Links |
-| --- | --- | --- |
-| **Kinora** | A flexible social platform built around shared experiences instead of swiping, for friends just hanging out, almost like miis or Wii style environments but for the modern 21st century. I'm currently looking at a cognitive engine that can train users on social interactive senarios etc, my goal is to build a living AI system that has human like intuition can interpret social patterns has trust and can read the environment: customisable avatars, small 3D places, labelled AI practice characters. Private prototype, not publicly launched yet. | [Case study](https://personal-website-ten-lyart.vercel.app/projects/kinora.html) |
-| **Quadmates** | Find a study partner and plan a session. Matches come with reasons, such as shared courses and overlapping hours. | [Live app](https://quadmates.ca) · [Case study](https://personal-website-ten-lyart.vercel.app/projects/quadmates.html) |
-| **TransitOps** | A transit-operations simulator for testing how dispatch decisions affect passengers. | [Live demo](https://transitops-phi.vercel.app/) · [Source](https://github.com/Tophacks/TransitOps) · [Case study](https://personal-website-ten-lyart.vercel.app/projects/transitops.html) |
-| **MergerLab** | Could AI have flagged Adobe's proposed Figma acquisition as risky? The model's honest answer: indeterminate. Honestly the current mathematical means I am using has currently could not determine the deal would fall through however I do have a strong belief AI could use perception to see things than may have been overlooked not saying the top humans could see the deal fall through I'm exploring what's already proven | [Case study](https://personal-website-ten-lyart.vercel.app/projects/mergerlab.html) |
+### Kinora Operator
+An engineering preview of an agent for authorized computer operation, software diagnosis and repair, and infrastructure maintenance. It includes [defensive security](https://github.com/Tophacks/kinora-operator-public/blob/HEAD/docs/SECURITY_DEFENSE.md) work with signed scope and approval for containment. It has not run on a production system.
 
-Kinora, Quadmates and MergerLab are private repositories; their case studies describe them without publishing source code. More, including NeuroSim 2.0 and TransitOps-M, is on the [portfolio](https://personal-website-ten-lyart.vercel.app/#projects).
+[Public showcase](https://github.com/Tophacks/kinora-operator-public): selected source, documents and project-run results, including failures. The full repository is private. Inspired by LaunchPal, a collaborative ElevenLabs hackathon project with ahnafh26 and Stickpie.
+
+### Kinora Cognitive Engine
+A hybrid conversational system: probabilistic reading of each message, a continuous affective state and expected-utility behaviour selection, with a language model producing only the wording. Its small neural models were trained on synthetic data, and accuracy on real conversations is unknown.
+
+[Research notes and source excerpts](https://github.com/Tophacks/kinora-cognitive-research)
+
+### TransitOps
+A transit operations simulator that compares fixed operations with adaptive dispatch and signal priority. It uses Python, FastAPI, SUMO/TraCI, WebSockets, Next.js, MapLibre and Docker. The corridor is Waterloo-inspired and not calibrated to real operations.
+
+[Source](https://github.com/Tophacks/TransitOps) · [Demo](https://transitops-phi.vercel.app/)
+
+### RailOps
+A 3D railway environment inside TransitOps with train driving, interlocking and a radio interface. It builds on [RailwayAssets](https://github.com/Tophacks/RailwayAssets), my track geometry and train physics library. Station dimensions and operating rules are simulation assumptions.
+
+[Demo](https://transitops-phi.vercel.app/railops) · [Documentation](https://github.com/Tophacks/TransitOps/blob/HEAD/docs/railops.md)
+
+### Quadmates
+A study-partner app for University of Waterloo and Wilfrid Laurier students, with matching by courses and schedule, real-time chat and study groups. Built with React, Node/Express and Supabase. The source is private.
+
+[Live app](https://quadmates.ca) · [Case study](https://personal-website-ten-lyart.vercel.app/projects/quadmates.html)
+
+## Other work
+
+- [NeuroSim 2.0](https://github.com/Tophacks/NeuroSim-2.0): a simplified 2D rocket-landing simulator for reinforcement learning.
+- [Applied Computational Research](https://github.com/Tophacks/Applied-Computational-Research): experiments, limitations and negative results.
+
+## How I build
+
+I use AI coding agents, mainly Claude, heavily. A large share of the code and commits in some of these projects is theirs, and repository histories and manifests record that attribution.
