@@ -38,4 +38,4 @@ A study-partner app for University of Waterloo and Wilfrid Laurier students, wit
 
 ## How I build
 
-I use AI coding agents, mainly Claude, but well focusing more on the architecture and mathematicsA
+My work focuses on system architecture, applied mathematics, computational modelling and software engineering. I prioritize rigorous experimentation, reproducibility, system reliability and empirical validation.
