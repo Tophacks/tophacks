@@ -38,4 +38,4 @@ A study-partner app for University of Waterloo and Wilfrid Laurier students, wit
 
 ## How I build
 
-I use AI coding agents, mainly Claude, heavily. A large share of the code and commits in some of these projects is theirs, and repository histories and manifests record that attribution.
+I use AI coding agents, mainly Claude, but well focusing more on the architecture and mathematicsA
